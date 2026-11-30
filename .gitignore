@@ -1,0 +1,22 @@
+# Build artifacts
+*.o
+*.obj
+*.exe
+sim_cache
+batch
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# Course traces / temporary outputs
+traces/
+*.out
+my_output*
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
